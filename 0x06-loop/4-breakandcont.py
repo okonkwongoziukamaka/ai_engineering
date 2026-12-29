@@ -1,24 +1,27 @@
-# In Python, break entirely terminates the loop, while continue only skips the rest of the current iteration and jumps directly to the next one. [1] (https://www.scaler.com/topics/difference-between-break-and-continue-in-python/), [2] (https://www.boot.dev/blog/python/python-break-vs-continue)
-Think of a loop like a playlist: break turns off the music player completely, whereas continue hits the "skip" button on the current song to play the next one.
+# the difference between break and continue in python programming
+# In Python, break entirely terminates the loop, while continue only skips
+#  the rest of the current iteration and jumps directly to the next one. 
+# Think of a loop like a playlist: break turns off the music player completely, whereas continue hits the "skip" button on the current song to play the next one.
 
-Direct Comparison
+# Direct Comparison
 
-Feature	                    break	                       continue
-Impact on Loop	    Exits the loop entirely.	        Skips only the current turn.
-Next Code Line	    Runs the code after the loop block.	Jumps back to the top of the loop.
-Remaining Turns	    Cancelled.	                        Executed normally.
-Common Use Case	    Stopping early because you found
-                    what you need or hit an error.	     Filtering out unwanted data or skipping specific values.
+# Feature	                    break	                       continue
+# Impact on Loop	    Exits the loop entirely.	        Skips only the current turn.
+# Next Code Line	    Runs the code after the loop block.	Jumps back to the top of the loop.
+# Remaining Turns	    Cancelled.	                        Executed normally.
+# Common Use Case	    Stopping early because you found
+#                       what you need or hit an error.	     Filtering out unwanted data or skipping specific values.
 
 
-How to Apply Them (With Examples)
+# How to Apply Them (With Examples)
 
-Both statements are typically used inside an if statement within for or while loops. [1] (https://unstop.com/blog/break-and-continue-in-python), [2] (https://www.programiz.com/python-programming/break-continue)
+#Both statements are typically used inside an if statement within for or while loops. [1] (https://unstop.com/blog/break-and-continue-in-python), [2] (https://www.programiz.com/python-programming/break-continue)
 
 
 1. How to use break
 
-Use break when you no longer need to keep looping. For example, if you are searching a list for a specific item, you should stop looking once you find it. [1] (https://www.youtube.com/watch?v=6Z2Xsil5yOw&vl=en), [2] (https://www.youtube.com/watch?v=3sT_Pnl5oAg), [3] (https://unstop.com/blog/break-and-continue-in-python)
+# Use break when you no longer need to keep looping. 
+# For example, if you are searching a list for a specific item, you should stop looking once you find it. [1] (https://www.youtube.com/watch?v=6Z2Xsil5yOw&vl=en), [2] (https://www.youtube.com/watch?v=3sT_Pnl5oAg), [3] (https://unstop.com/blog/break-and-continue-in-python)
 python
 items = ["apple", "banana", "orange", "grape", "pear"]
 

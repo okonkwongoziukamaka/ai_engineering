@@ -1,4 +1,4 @@
-# a program to imlement a fuction for addition subtraction, multiplication and division
+# a program to imlement a fuction for addition subtraction, multiplication, division and mod
 
 def add(num1, num2):
     return (num1 + num2)

@@ -1,4 +1,4 @@
-# a program 
+# a program to use except
 
 try:
     result = 10/0

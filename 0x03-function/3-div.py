@@ -5,4 +5,3 @@ def div(num1, num2):
 
 result = div(45, 9)
 print(result)
-print(result)

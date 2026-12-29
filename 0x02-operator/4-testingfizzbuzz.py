@@ -1,4 +1,4 @@
-# a program that uses?explains multiple conditions/flow
+# a program that uses explains multiple conditions/flow
 
 num = int(input("Enter te numbe of your choice: " ))
 

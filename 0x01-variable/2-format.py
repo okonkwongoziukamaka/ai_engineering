@@ -1,4 +1,4 @@
-# a program that explains print format
+# a program that uses f-strings to insert variable values into a string (that explains print format)
 
 price = 9999.99
 school = "Rashnotech"

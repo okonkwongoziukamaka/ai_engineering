@@ -1,4 +1,7 @@
 # a program with calculator logic
+# from calc import add, sub, mult, div, mod is the same as the lines of codes 
+# in line 4 to 8
+
 
 add = __import__("calc").add
 sub = __import__("calc").sub

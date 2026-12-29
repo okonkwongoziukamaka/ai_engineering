@@ -4,7 +4,8 @@ Mutability	Mutable (can add, remove, or change items)	    Immutable (fixed once 
 Syntax	    Uses square brackets: [1, 2, 3]	                Uses parentheses: (1, 2, 3)
 Memory      Usage	Consumes more memory	                Consumes less memory
 Speed	    Slightly slower for iteration and lookup        Slightly faster for iteration and lookup
-Methods	    Many methods (append(), remove(), sort(), etc.);Few methods (count(), index())
-Dictionary  Keys	Cannot be used as dictionary keys (unhashable)	Can be used as dictionary keys (hashable)
+Methods	    Many methods (append(), remove(), sort(), etc)  Few methods (count(), index())
+Dictionary  Keys	Cannot be used as dictionary keys   	Can be used as dictionary keys
+
 
 
